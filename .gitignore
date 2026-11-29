@@ -1,0 +1,24 @@
+# Closed-source: keep all source code and local build artifacts out of the public repo
+plugin_src/
+mod_src/
+dist/
+tools/
+.vscode/
+.clangd
+*.obj
+*.exp
+*.lib
+*.pdb
+*.ilk
+*.res
+*.log
+
+# Local personal & staging files
+Test_Setup.bat
+README_KURULUM.txt
+release/WORKSHOP_ACIKLAMA.txt
+release/steam_workshop/
+release/dualsense_plugin_release/
+release/ETS2_DualSense_HeavyFeel.zip
+release/ETS2_DualSense_HeavyFeel_v2.0.zip
+release/preview.jpg

@@ -1,0 +1,6 @@
+{
+  "version": "3.3.0",
+  "setup_url": "https://raw.githubusercontent.com/oktaywhite/ets2-dualsense-triggers/main/release/ETS2_DualSense_Setup.exe",
+  "notes_en": "Automatic update checker on game launch, Touchpad cabin look, 1:1 Gyro steering, and safe trigger wear warnings.",
+  "notes_tr": "Oyun açılışında otomatik sürüm kontrolü, Touchpad kabin bakışı, 1:1 Jiroskop direksiyon ve tetik koruma uyarıları."
+}
