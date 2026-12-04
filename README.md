@@ -124,5 +124,5 @@ Back up your existing `controls.sii` first, then copy [`optional/controls.sii`](
 ---
 
 <div align="center">
-<sub>Copyright © 2026 Oktay · All Rights Reserved — See <a href="LICENSE">LICENSE</a></sub>
+<sub>Copyright © 2026 oktaywhite · All Rights Reserved — See <a href="LICENSE">LICENSE</a></sub>
 </div>
